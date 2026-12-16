@@ -5,7 +5,7 @@
 <div align ="center">
   <pre>
     🖥️Im a 17 year old French developer
-    ✨Im a full-stack, mobile, discord, python developer
+    ✨Im a full-stack, backend-mobile, discord, python developer
     ☕I am studying cybersecurity and want to become a pentester
   </pre>
   <br>
