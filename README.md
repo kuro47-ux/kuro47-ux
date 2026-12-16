@@ -4,9 +4,9 @@
 </div>
 <div align ="center">
   <pre>
-    🖥️Im a 17 year old French developer
-    ✨Im a full-stack, backend-mobile, discord, python developer
-    ☕I am studying cybersecurity and want to become a pentester
+    🖥️I'm a 17 year old French developer
+    ✨I'm a full-stack, backend-mobile, discord, python developer
+    ☕I'm studying cybersecurity and want to become a pentester
   </pre>
   <br>
   <h1>Languages & Tools 👨‍💻 🛠</h1>
