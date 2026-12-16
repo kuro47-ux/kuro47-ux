@@ -16,5 +16,5 @@
   <br>
   <h1>My Discord</h1>
 
-  [![Discord Presence](https://lanyard.cnrad.dev/api/1380528741872042106?animatedDecoration=true&bg=fee2ee&theme=light&showDisplayName=true&borderRadius=30px)](https://discord.com/users/1380528741872042106)
+  [![Discord Presence](https://lanyard.cnrad.dev/api/1380528741872042106?animatedDecoration=true&bg=fee2ee&theme=light&showDisplayName=true&borderRadius=30px&hideBadges=true)](https://discord.com/users/1380528741872042106)
 </div>
