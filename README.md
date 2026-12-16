@@ -10,5 +10,5 @@
   </pre>
   <br>
   <h1>Languages & Tools 👨‍💻 🛠</h1>
-  [![My Skills](https://skillicons.dev/icons?i=rust,vscode,arch,bash,css,html,js,mongodb,nodejs,discord,discordjs,git,github,notion,py&perline=5)](https://skillicons.dev)
+  [![My Skills](https://skillicons.dev/icons?i=rust,vscode,arch,bash,css,html,js,mongodb,nodejs,discord,discordjs,git,github,notion,py&perline=5)]
 </div>
