@@ -5,10 +5,16 @@
 <div align ="center">
   <pre>
     🖥️Im a 17 year old French developer
-    ✨Im a full-stack and mobile developer
+    ✨Im a full-stack, mobile, discord, python developer
     ☕I am studying cybersecurity and want to become a pentester
   </pre>
   <br>
   <h1>Languages & Tools 👨‍💻 🛠</h1>
-  [![My Skills](https://skillicons.dev/icons?i=rust,vscode,arch,bash,css,html,js,mongodb,nodejs,discord,discordjs,git,github,notion,py&perline=5)]
+  
+  ![My Skills](https://skillicons.dev/icons?i=rust,vscode,arch,bash,css,html,js,mongodb,nodejs,discord,discordjs,git,github,notion,py&perline=5)
+  <br>
+  <br>
+  <h1>My Discord</h1>
+
+  [![Discord Presence](https://lanyard.cnrad.dev/api/1380528741872042106?animatedDecoration=true&bg=fee2ee&theme=light&showDisplayName=true&borderRadius=30px)](https://discord.com/users/1380528741872042106)
 </div>
